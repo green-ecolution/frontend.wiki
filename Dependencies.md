@@ -15,13 +15,14 @@ Tanstack Router ist ein moderner, leistungsfähiger Router für React-Anwendunge
 ### Verwendungszweck
 Wird für die Navigation und das Routing innerhalb von SPA (Single Page Applications) verwendet, um verschiedene Ansichten der Applikation je nach URL darzustellen.
 
-Referenzen:
+### Referenzen
 - [Tanstack Router Dokumentation](https://tanstack.com/router/latest/docs/framework/react/overview)
 
 ## Zustand
 Zustand ist eine minimalistische, jedoch kraftvolle State Management Bibliothek für React. Sie zeichnet sich durch eine einfache API und einen flexiblen Ansatz zum Speichern und Aktualisieren des Anwendungszustands aus. Zustand nutzt React Hooks, um den globalen Zustand über Komponenten hinweg einfach zu teilen und zu verwalten.
 
-Verwendungszweck: Dient dem Speichern, Aktualisieren und Zugreifen des globalen Anwendungszustands, um eine konsistente und effiziente Zustandsverwaltung zu ermöglichen.
+### Verwendungszweck
+Dient dem Speichern, Aktualisieren und Zugreifen des globalen Anwendungszustands, um eine konsistente und effiziente Zustandsverwaltung zu ermöglichen.
 
 ### Referenzen
 - [Zustand Website](https://zustand-demo.pmnd.rs/)
