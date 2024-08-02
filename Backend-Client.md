@@ -1,8 +1,8 @@
 ## Was macht der Backend Client
-Um die Api von unseren Backend ansprechen zu können, wird automatisiert ein Backend Client generiert. Das Backend stellt seine Api Definition über swagger zu verfügung (siehe backend/swagger). Swagger bzw. OpenAPI stellt eine Code Generator zur Verfügung, um durch die Swagger Api Definition einen Client in unterschiedlichen Sprachen zu generieren. Uns interessiert dabei die Eigenschaft, dass der Generator die Definitionen in TypeScript geneiert. 
+Um die API von unserem Backend ansprechen zu können, wird automatisch ein Backend Client generiert. Das Backend stellt seine Api Definition über Swagger zur Verfügung (siehe backend/swagger). Swagger bzw. OpenAPI stellt einen Codegenerator zur Verfügung, um aus der Swagger-Api-Definition einen Client in verschiedenen Sprachen zu generieren. Uns interessiert die Eigenschaft, dass der Generator die Definitionen in TypeScript generiert.
 
 ## Backend Client generieren
-Es steht ein Skript zur Verfügung, welches einen Backend Client generiert. Der Backend Client wird in einem seperaten Workspace in dem Ordner `backen-client` generiert. Der Client kann wie folgt erstellt werden.
+Es steht ein Skript zur Verfügung, das einen Backend Client generiert. Der Backend Client wird in einem separaten Workspace im Ordner `backen-client` generiert. Der Client kann wie folgt erstellt werden
 
 ```bash
 yarn generate # erstellt einen Backend Client vom dev deployment (app.dev.green-ecolution.de)
