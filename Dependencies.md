@@ -27,6 +27,13 @@ Dient dem Speichern, Aktualisieren und Zugreifen des globalen Anwendungszustands
 ### Referenzen
 - [Zustand Website](https://zustand-demo.pmnd.rs/)
 
+## Zod
+
+### Verwendungszweck
+
+### Referenzen
+- [Zod Dokumentation](https://zod.dev/)
+
 ## Leaflet
 Leaflet ist eine führende Open-Source-JavaScript-Bibliothek zur Erstellung mobiler, interaktiver Karten. Mit einer einfachen API und einer breiten Palette von Funktionen ermöglicht Leaflet die Einbindung von detaillierten Karten und Ortsdaten in Webapplikationen. Es unterstützt Features wie Zoom, Markierungen, Popups und GeoJSON-Daten.
 
