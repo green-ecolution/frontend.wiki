@@ -39,7 +39,7 @@ yarn rebuild
 ### Erläuterung
 Näheres zu dem Skript ist in der [Backend Client Dokumentation](https://github.com/green-ecolution/green-ecolution-frontend/wiki/Backend-Client#backend-client-generieren) ersichtlich
 
-### Vite Server starten
+## Vite Server starten
 Da nun alle Abhängigkeiten und der Backend Client existieren, kann die Developer Umgebung mittels Vite gestartet werden. Standardmäßig ist Vite unter der Adresse `http://localhost:5173` erreichbar. In der Console beim Starten steht allerdings, unter welcher Adresse Vite erreichbar ist. Zum starten wird folgender Befehl ausgeführt:
 
 ```bash
