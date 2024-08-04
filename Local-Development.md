@@ -21,6 +21,27 @@ yarn install
 ```
 
 ## Backend Client generieren
+Es gibt zwei Möglichkeiten, den API Client zu erstellen. Einmal eine lokal laufende Backend oder über die veröffentlichte Developer Backend Instanz.
 
+### TL;DR
+**Lokale Backend Instanz**
+```bash
+yarn generate:local # Holt sich api-docs.json von http://localhost:3000
+yarn rebuild
+```
 
+**Veröffentlichte Developer Backend Instanz**
+```bash
+yarn generate # Holt sich api-docs.json von https://app.dev.green-ecolution.de
+yarn rebuild
+```
 
+### Erläuterung
+Näheres zu dem Skript ist in der [Backend Client Dokumentation](https://github.com/green-ecolution/green-ecolution-frontend/wiki/Backend-Client#backend-client-generieren) ersichtlich
+
+## Verbindung zum Backend
+Das Frontend benötigt eine Verbindung zum Backend, um Daten zu erhalten. Folgende Möglichkeiten existieren, um sich mit verschiedenen Backends zu verbinden
+
+1. Verbindung über `/api` oder `/api-local` geht zum lokal laufenden Backend `http://localhost:3000` (default)
+2. Verbindung über `/api-dev` geht zu `https://app.dev.green-ecolution.de/api`
+3. Verbindung über `/api-stage` geht zu `https://app.stage.green-ecolution.de/api`
