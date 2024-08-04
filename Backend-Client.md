@@ -2,8 +2,8 @@
 Um die Kommunikation mit unserer Backend-API zu vereinfachen, nutzen wir einen automatischen Generierungsprozess, der einen TypeScript-basierten Backend Client aus der Swagger-Api-Definition erstellt. Diese Generierung kann für die Entwicklungsumgebung oder eine lokale Instanz erfolgen. Bei Änderungen an der Backend-API sorgt das erneute Ausführen des Generierungsskripts dafür, dass der Client aktualisiert wird, ohne dass manuelle Anpassungen im Code nötig sind.
 
 ```bash
-yarn generate # Erstellt einen Backend Client für das Entwicklungsdeployment (app.dev.green-ecolution.de)
-yarn generate:local # Erstellt einen Backend Client für eine lokale Backend-Instanz (localhost:3000)
+yarn generate # Erstellt einen Backend Client von app.dev.green-ecolution.de
+yarn generate:local # Erstellt einen Backend Client von localhost:3000
 ```
 
 ## Beschreibung
@@ -13,8 +13,8 @@ Unser Backend-System ermöglicht es, durch eine automatische Generierung, einen 
 Für die Generierung des Backend-Clients steht ein spezielles Skript bereit. Dieser Prozess platziert den generierten Client in einem separaten Workspace-Ordner `backend-client`. Der Client kann durch folgende Befehle erstellt werden:
 
 ```bash
-yarn generate # Erstellt den Client basierend auf dem Entwicklungsdeployment
-yarn generate:local # Erstellt den Client basierend auf einer lokalen Backend-Instanz
+yarn generate # Erstellt einen Backend Client von app.dev.green-ecolution.de
+yarn generate:local # Erstellt einen Backend Client von localhost:3000
 ```
 
 ### Was macht das Skript?
