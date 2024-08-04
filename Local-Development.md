@@ -53,6 +53,9 @@ Das Frontend benötigt eine Verbindung zum Backend, um Daten zu erhalten. Folgen
 2. Verbindung über `/api-dev` geht zu `https://app.dev.green-ecolution.de/api`
 3. Verbindung über `/api-stage` geht zu `https://app.stage.green-ecolution.de/api`
 
+![green-ecolution-vite-proxy](https://github.com/user-attachments/assets/b9656ca1-2a67-44c7-b1a1-6c9a62795452)
+
+
 ### Vite in einem Modus starten
 Um nun Vite in einem Modus für die Backend Verbindung zu starten, muss lediglich die Umgebungsvariable beim Starten gesetzt werden. Beispiel für die Verbindung zur öffentlichen dev Umgebung:
 
