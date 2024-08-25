@@ -49,7 +49,7 @@ yarn dev
 ## Verbindung zum Backend
 Das Frontend benötigt eine Verbindung zum Backend, um Daten zu erhalten. Folgende Möglichkeiten existieren, um sich mit verschiedenen Backends zu verbinden. Dabei wird der Path zur api angepasst. Innerhalb von Vite leitet der Proxy die Anfrage  an unterschiedliche Server weiter. Der Pfad kann mittels der Umgebungsvariable `VITE_BACKEND_BASEURL` gesetzt werden. Ist nichts gesetzt, wird auf Punkt 1. weitergeleitet.
 
-1. Verbindung über `/api-local` geht zum lokal laufenden Backend `http://localhost:3000` (default)
+1. Verbindung über `/api-local` geht zum lokal laufenden Backend `http://localhost:3000/api` (default)
 2. Verbindung über `/api-dev` geht zu `https://app.dev.green-ecolution.de/api`
 3. Verbindung über `/api-stage` geht zu `https://app.stage.green-ecolution.de/api`
 
