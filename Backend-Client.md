@@ -1,3 +1,5 @@
+Voraussetzung: Docker
+
 ## TL;DR
 Um die Kommunikation mit unserer Backend-API zu vereinfachen, nutzen wir einen automatischen Generierungsprozess, der einen TypeScript-basierten Backend Client aus der Swagger-Api-Definition erstellt. Diese Generierung kann für die Entwicklungsumgebung oder eine lokale Instanz erfolgen. Bei Änderungen an der Backend-API sorgt das erneute Ausführen des Generierungsskripts dafür, dass der Client aktualisiert wird, ohne dass manuelle Anpassungen im Code nötig sind.
 
