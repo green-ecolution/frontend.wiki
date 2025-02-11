@@ -30,7 +30,7 @@ Dient dem Speichern, Aktualisieren und Zugreifen des globalen Anwendungszustands
 ## Zod
 
 ### Verwendungszweck
-Zustandsverwaltung
+schema declaration and validation library
 
 ### Referenzen
 - [Zod Dokumentation](https://zod.dev/)
