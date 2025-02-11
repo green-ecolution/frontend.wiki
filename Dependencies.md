@@ -30,9 +30,18 @@ Dient dem Speichern, Aktualisieren und Zugreifen des globalen Anwendungszustands
 ## Zod
 
 ### Verwendungszweck
+Zustandsverwaltung
 
 ### Referenzen
 - [Zod Dokumentation](https://zod.dev/)
+
+## React Hook Forms
+
+### Verwendungszweck
+Formulare
+
+### Referenz
+- [React Hook Forms Doc](https://react-hook-form.com/docs)
 
 ## Leaflet
 Leaflet ist eine führende Open-Source-JavaScript-Bibliothek zur Erstellung mobiler, interaktiver Karten. Mit einer einfachen API und einer breiten Palette von Funktionen ermöglicht Leaflet die Einbindung von detaillierten Karten und Ortsdaten in Webapplikationen. Es unterstützt Features wie Zoom, Markierungen, Popups und GeoJSON-Daten.
