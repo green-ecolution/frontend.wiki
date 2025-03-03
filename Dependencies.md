@@ -36,14 +36,14 @@ Used for schema declaration and form validation
 ### References
 - [Zod Documentation](https://zod.dev/)
 
-## React Hook Forms
-React Hook Forms is a lightweight library for managing form state and validation in React. It optimizes performance by minimizing re-renders and provides easy integration with existing UI libraries.
+## React Hook Form
+React Hook Form is a lightweight library for managing form state and validation in React. It optimizes performance by minimizing re-renders and provides easy integration with existing UI libraries.
 
 ### Purpose of use
 Used for form handling by providing efficient state management and validation.
 
 ### References
-- [React Hook Forms Documentation](https://react-hook-form.com/docs)
+- [React Hook Form Documentation](https://react-hook-form.com/docs)
 
 ## Leaflet
 Leaflet is a leading open source JavaScript library for creating mobile, interactive maps. With a simple API and a wide range of functions, Leaflet enables the integration of detailed maps and location data into web applications. It supports features such as zoom, markers, popups and GeoJSON data. To use Leaflet in our system, we utilize React Leaflet, which provides seamless integration with React components.
@@ -54,3 +54,14 @@ Used to integrate an interactive map for visualizing location data. In this case
 ### References
 - [Offizielle Leaflet Website](https://leafletjs.com/)
 - [React Leaflet](https://react-leaflet.js.org/)
+
+### Other used dependencies
+This section lists additional dependencies that are used in the project but do not significantly impact the application's architecture. Their primary purpose is to simplify development tasks.
+
+- @splidejs/react-splide for Slider
+- date-fns for handling and displaying dates
+- immer for working with immutable states
+- lottie-react for using svg animations
+- lucide-react for using general icons
+- react-json-view for debugging purposes
+- recharts for displaying data in graphs
