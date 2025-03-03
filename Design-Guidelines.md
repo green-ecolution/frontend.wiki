@@ -18,3 +18,9 @@ The design of the application uses four main colors. Additional colors can be us
 All other used colors can be found in the `tailwind.config.ts`.
 
 ![colors](https://github.com/user-attachments/assets/7baad253-8187-459e-9623-cb442b8d5dd3)
+
+For accessibility reasons, not all color combinations should be used. To ensure sufficient contrast and readability, refer to the following graphic, which was created using [ EightShapes Contrast Grid](https://contrast-grid.eightshapes.com). This helps maintain an inclusive design that is accessible to all users.
+
+![contrast](https://github.com/user-attachments/assets/f938c860-e1ce-4524-b977-8706edae7c37)
+
+
