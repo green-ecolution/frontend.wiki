@@ -52,7 +52,7 @@ Leaflet is a leading open source JavaScript library for creating mobile, interac
 Used to integrate an interactive map for visualizing location data. In this case, the map displays trees and tree clusters, allowing users to interact with the data. 
 
 ### References
-- [Offizielle Leaflet Website](https://leafletjs.com/)
+- [Official Leaflet Website](https://leafletjs.com/)
 - [React Leaflet](https://react-leaflet.js.org/)
 
 ## Other used dependencies
