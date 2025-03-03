@@ -55,13 +55,13 @@ Used to integrate an interactive map for visualizing location data. In this case
 - [Offizielle Leaflet Website](https://leafletjs.com/)
 - [React Leaflet](https://react-leaflet.js.org/)
 
-### Other used dependencies
+## Other used dependencies
 This section lists additional dependencies that are used in the project but do not significantly impact the application's architecture. Their primary purpose is to simplify development tasks.
 
-- @splidejs/react-splide for Slider
-- date-fns for handling and displaying dates
-- immer for working with immutable states
-- lottie-react for using svg animations
-- lucide-react for using general icons
-- react-json-view for debugging purposes
-- recharts for displaying data in graphs
+- [@splidejs/react-splide](https://splidejs.com/integration/react-splide/)for Slider
+- [date-fns](https://date-fns.org/) for handling and displaying dates
+- [immer](https://immerjs.github.io/immer/) for working with immutable states
+- [lottie-react](https://lottiereact.com/) for using svg animations
+- [lucide-react](https://lucide.dev/guide/packages/lucide-react) for using general icons
+- [react-json-view](https://www.npmjs.com/package/react-json-view) for debugging purposes
+- [recharts](https://recharts.org/en-US) for displaying data in graphs
