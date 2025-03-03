@@ -26,6 +26,6 @@ For styling, the application utilizes [TailwindCSS](https://v3.tailwindcss.com/)
 To optimize development speed and performance, the project is built with [Vite](https://vite.dev/), a next-generation front-end build tool. Vite provides fast hot module replacement (HMR), instant server startup, and optimized builds, significantly improving the developer experience compared to traditional bundlers.
 
 ### Used versions
-- React: v18.3
-- TailwindCSS: v3.4
-- Vite: v5.3
+- React: `^18.3`
+- TailwindCSS: `^3.4`
+- Vite: `^5.3`
