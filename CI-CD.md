@@ -19,6 +19,24 @@ In this section provides an overview of specific GitHub Actions workflows that a
   - Builds the project
   - Pushes the successfully built artefact to the GitHub artefact repository
 
+### `build-and-push-prod.yaml`
+- Use: Automates the build and push process for production releases.
+- Trigger: Activated when a pull request from a `release` or `hotfix/` branch is merged into main
+- Tasks:
+  - Extracts the version from the branch name
+  - Creates a GitHub release
+  - Merges main into develop
+  - Builds and pushes the Docker image to GitHub Container Registry (GHCR)
+  - Notifies the management repository to update submodules
+
+### `build-and-push-stage.yaml`
+- Use: Automates the build and push process for the staging environment.
+- Trigger: Activated on push to `release` or `hotfix` branches, or manually via workflow dispatch.
+- Tasks:
+  - Extracts the version from the branch name
+  - Builds and pushes the Docker image to GitHub Container Registry (GHCR)
+  - Notifies the management repository to update submodules
+
 ### `build-and-test-on-pr.yaml`
 
 - Use: Ensures that pull requests (PRs) are built and tested before they are merged into the main branch
@@ -34,6 +52,12 @@ In this section provides an overview of specific GitHub Actions workflows that a
 - Tasks:
   - Automatically creates a new pull request with the changes made
   - Ensures that changes to the API in the backend are compatible with the frontend
+
+### `notify-on-new-issue.yaml`
+- Use: Sends notifications in Discord when a new issue is created
+- Trigger: Activated when a new issue is created.
+- Tasks:
+  - Sends a notification in Discord to a channel to inform about the new issue
 
 ### `notify-on-reviewer-needed.yaml`
 
