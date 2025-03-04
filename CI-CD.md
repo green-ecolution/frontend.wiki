@@ -21,7 +21,7 @@ In this section provides an overview of specific GitHub Actions workflows that a
 
 ### `build-and-push-prod.yaml`
 - Use: Automates the build and push process for production releases.
-- Trigger: Activated when a pull request from a `release` or `hotfix/` branch is merged into main
+- Trigger: Activated when a pull request from a `release` or `hotfix` branch is merged into main
 - Tasks:
   - Extracts the version from the branch name
   - Creates a GitHub release
