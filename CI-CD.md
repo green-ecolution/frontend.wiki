@@ -20,6 +20,7 @@ In this section provides an overview of specific GitHub Actions workflows that a
   - Pushes the successfully built artefact to the GitHub artefact repository
 
 ### `build-and-push-prod.yaml`
+
 - Use: Automates the build and push process for production releases.
 - Trigger: Activated when a pull request from a `release` or `hotfix` branch is merged into main
 - Tasks:
@@ -30,6 +31,7 @@ In this section provides an overview of specific GitHub Actions workflows that a
   - Notifies the management repository to update submodules
 
 ### `build-and-push-stage.yaml`
+
 - Use: Automates the build and push process for the staging environment.
 - Trigger: Activated on push to `release` or `hotfix` branches, or manually via workflow dispatch.
 - Tasks:
