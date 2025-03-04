@@ -1,45 +1,43 @@
-# GitHub Actions Workflows
-In diesem Wiki-Eintrag werden wir eine Übersicht über spezifische GitHub Actions Workflows bereitstellen, die in unserem Projekt verwendet werden. Nachfolgend finden sich Details zu den spezifischen Workflows:
+# CI/CD & GitHub Actions
 
-## `build-and-push-develop.yaml`
+**CI/CD (Continuous Integration & Continuous Deployment/Delivery)** is a software development approach that uses automation to quickly and reliably deliver code changes to production.
 
-### Zweck
-Automatisiert den Build- und Push-Prozess für den `develop` Branch.
+* **Continuous Integration (CI)** ensures that code changes are automatically tested and integrated as soon as they are pushed to the repository.
+* **Continuous Deployment/Delivery (CD)** automates the release of tested code to testing or production environments.
 
-### Funktionsweise:
-- Trigger: Aktiviert bei jedem Push in den `develop` Branch.
-- Hauptaufgaben:
-  - Baut das Projekt.
-  - Pushed das erfolgreich gebaute Artefakt in die GitHub Artefakt-Repository.
+**GitHub Actions** is an automation platform within GitHub that enables CI/CD workflows. It allows developers to manage build, test, and deployment processes directly in their repositories.
 
-## `build-and-test-on-pr.yaml`
+In this section provides an overview of specific GitHub Actions workflows that are used in this project. Below you will find details on the specific workflows:
 
-### Zweck
-Stellt sicher, dass Pull Requests (PRs) gebaut und getestet werden, bevor sie in den Hauptbranch gemerged werden.
+## Used Workflows
 
-### Funktionsweise
-- Trigger: Aktiviert bei der Erstellung eines neuen Pull Requests gegen den `develop` Branch.
-- Hauptaufgaben:
-  - Baut den Stand des PRs.
-  - Führt alle definierten Tests aus, um die Integrität des Codes zu gewährleisten.
+### `build-and-push-develop.yaml`
+
+- Use: Automates the build and push process for the `develop` branch
+- Trigger: Activated with every push into the `develop` branch
+- Tasks:
+  - Builds the project
+  - Pushes the successfully built artefact to the GitHub artefact repository
+
+### `build-and-test-on-pr.yaml`
+
+- Use: Ensures that pull requests (PRs) are built and tested before they are merged into the main branch
+- Trigger: Activated when a new pull request is created against the `develop` branch
+- Tasks:
+  - Builds the state of the PR
+  - Executes all defined tests to ensure the integrity of the code
   
-## `create-pr-on-backend-api-change.yaml`
+### `create-pr-on-backend-api-change.yaml`
 
-### Zweck
-Automatisiert die Erstellung von Pull Requests bei Änderungen am Backend oder der API.
+- Use: Automates the creation of pull requests when changes are made to the backend or the API
+- Trigger: Activated by changes in the API definition from the backend, is triggered by the backend workflow
+- Tasks:
+  - Automatically creates a new pull request with the changes made
+  - Ensures that changes to the API in the backend are compatible with the frontend
 
-### Funktionsweise
-- Trigger: Aktiviert bei Änderungen im der API Definition vom Backend, wird vom Backend Workflow angestoßen
-- Hauptaufgaben:
-  - Erstellt automatisch einen neuen Pull Request mit den vorgenommenen Änderungen.
-  - Soll sicherstellen, das Änderungen an der API im Backend mit dem Frontend kompatible sind
+### `notify-on-reviewer-needed.yaml`
 
-## `notify-on-reviewer-needed.yaml`
-
-### Zweck
-Sendet Benachrichtigungen in Discord, wenn ein Pull Request Reviewer benötigt. Wird angestoßen, wenn das Tag `need-reviewer` im PR gesetzt wird.
-
-### Funktionsweise
-- Trigger: Aktiviert, wenn ein Pull Request erstellt und der Tag `need-reviewer` gesetzt wird.
-- Hauptaufgaben:
-  - Sendet eine Benachrichtigung in Discord an ein channel, um über den Review-Bedarf zu informieren.
+- Use: Sends notifications in Discord when a pull request requires a reviewer. Is triggered when the `need-reviewer` tag is set in the PR.
+- Trigger: Activated when a pull request is created and the `need-reviewer` tag is set.
+- Tasks:
+  - Sends a notification in Discord to a channel to inform about the review
