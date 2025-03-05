@@ -1,3 +1,7 @@
+## Home
+1. [Purpose of the project](Home)
+2. [[Tech-Stack]]
+
 ## Architecture
 1. [[Backend Client]]
 1. [[Dependencies]]
@@ -19,4 +23,5 @@
 ## Styleguide
 1. [[Commit styleguide]]
 
-## [[Further Features]]
+## Further Features
+1. [[Further Features]]
