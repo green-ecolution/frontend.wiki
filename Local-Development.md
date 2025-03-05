@@ -4,6 +4,7 @@ Für die Entwicklung im Frontend werden mehrere Dependencies benötigt wie z.B. 
 
 - [Node.js](https://nodejs.org/en)
 - [Yarn](https://yarnpkg.com/)
+- [Docker](https://www.docker.com/) (wird zum erstellen vom Backend Client benötigt)
 - [fnm](https://github.com/Schniz/fnm) (optional)
 
 `fnm` ist optional aber empfehlenswert, damit mit der selben Node Version gearbeitet wird. `fnm` ist ein Node.js Version Manager. Im Frontend Repository existiert eine `.node-version`, welche `fnm` versteht. Mittels folgenden Befehl in selben Verzeichnis wie die besagte Datei, wird sichergestellt, das die korrekte Node Version verwendet wird
