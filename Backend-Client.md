@@ -1,23 +1,21 @@
-Voraussetzung: Docker
-
-## TL;DR
-Um die Kommunikation mit unserer Backend-API zu vereinfachen, nutzen wir einen automatischen Generierungsprozess, der einen TypeScript-basierten Backend Client aus der Swagger-Api-Definition erstellt. Diese Generierung kann für die Entwicklungsumgebung oder eine lokale Instanz erfolgen. Bei Änderungen an der Backend-API sorgt das erneute Ausführen des Generierungsskripts dafür, dass der Client aktualisiert wird, ohne dass manuelle Anpassungen im Code nötig sind.
+## Overview
+To simplify communication with our backend API, we use an automated generation process that creates a TypeScript-based backend client from the Swagger API definition. This requires **Docker** and can be executed for the development environment or a local instance. When changes are made to the backend API, re-running the generation script ensures that the client is updated without requiring any manual code adjustments.
 
 ```bash
-yarn generate # Erstellt einen Backend Client von app.dev.green-ecolution.de
-yarn generate:local # Erstellt einen Backend Client von localhost:3000
+yarn generate # Generates a backend client from app.dev.green-ecolution.de  
+yarn generate:local # Generates a backend client from localhost:3000  
 ```
 
-## Beschreibung
-Unser Backend-System ermöglicht es, durch eine automatische Generierung, einen Backend Client zu erstellen, der für die Kommunikation mit unserer API konzipiert ist. Die API-Definition wird über Swagger, auch bekannt als OpenAPI, zur Verfügung gestellt (siehe `backend/swagger`). OpenAPI bietet einen leistungsstarken Codegenerator, der die API-Definition in Clients in verschiedenen Programmiersprachen umwandeln kann. Besonders interessant für unser Projekt ist die Fähigkeit, diese Definitionen in TypeScript umzusetzen, was eine nahtlose Integration in unsere TypeScript-basierten Frontend-Projekte ermöglicht.
+## Description
+Our backend system enables the automatic generation of a backend client designed for seamless communication with our API. The API definition is provided via Swagger, also known as OpenAPI (see `backend/swagger`). OpenAPI offers a powerful code generator that converts API definitions into clients in various programming languages. For our project, its ability to generate TypeScript-based definitions is particularly valuable, as it ensures smooth integration into our TypeScript-based frontend projects.
 
-## Backend Client generieren
-Für die Generierung des Backend-Clients steht ein spezielles Skript bereit. Dieser Prozess platziert den generierten Client in einem separaten Workspace-Ordner `backend-client`. Der Client kann durch folgende Befehle erstellt werden:
+## Generating the Backend Client
+A dedicated script is available for generating the backend client. This process places the generated client in a separate workspace folder named `backend-client`. The client can be generated using the following commands:
 
 ```bash
-yarn generate # Erstellt einen Backend Client von app.dev.green-ecolution.de
-yarn generate:local # Erstellt einen Backend Client von localhost:3000
+yarn generate # Generates a backend client from app.dev.green-ecolution.de  
+yarn generate:local # Generates a backend client from localhost:3000  
 ```
 
-### Was macht das Skript?
-Das Skript lädt die Swagger-API-Definition herunter und generiert daraus den Backend-Client in TypeScript. Dieser Client wird in einem eigenen Workspace abgelegt und kann direkt im Frontend verwendet werden. Bei zukünftigen Änderungen oder Aktualisierungen der Backend-API kann das Skript einfach erneut ausgeführt werden, sodass der Client stets auf dem neuesten Stand ist, ganz ohne manuelle Eingriffe in den Code.
+### What does the script do?
+The script downloads the Swagger API definition and generates a TypeScript-based backend client from it. This client is stored in a dedicated workspace and can be used directly in the frontend. Whenever the backend API undergoes changes or updates, simply re-running the script ensures that the client remains up to date—without any need for manual code adjustments.
