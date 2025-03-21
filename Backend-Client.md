@@ -1,5 +1,5 @@
 ## Overview
-To simplify communication with our backend API, we use an automated generation process that creates a TypeScript-based backend client from the Swagger API definition. This requires **Docker** and can be executed for the development environment or a local instance. When changes are made to the backend API, re-running the generation script ensures that the client is updated without requiring any manual code adjustments.
+To simplify communication with our backend API, we use an automated generation process that creates a TypeScript-based backend client from the Swagger API definition. This requires **Docker** and can be executed for the API of the development environment or a local instance. When changes are made to the backend API, re-running the generation script ensures that the client is updated without requiring any manual code adjustments.
 
 ```bash
 yarn generate # Generates a backend client from app.dev.green-ecolution.de  
