@@ -1,13 +1,12 @@
 The following environment variables are available:
 
 | Name | Description |
-| -------------------------- | ------------ |
-| `VITE_BACKEND_BASEURL`     | Gibt die Base URL vom Backend an. <br/> **default:** `/api-local`|
-| `VITE_FRONTEND_VERSION`    | Gibt die Version vom Frontend an <br/> **default:** `development`|
-| `VITE_FRONTEND_COMMIT_SHA` | Gibt den Git Commit sha an <br/> **default:** `<current sha>`|
-| `VITE_FRONTEND_BRANCH`     | Gibt den Git Commit sha an <br/> **default:** `<current git branch>`|
-| `VITE_FRONTEND_BUILD_TIME` | Angabe, wann das Frontend gebaut wurde <br/> **default:** `<current time>`|
-| `NODE_ENV`                 | Gibt die Entwicklungsumgebung an. Kann `production`, `staging` oder `development` sein. |
+| -------------------------- | -------------------------------------------------------------------------------------- |
+| `VITE_BACKEND_BASEURL`     | Set Base URL from backend. <br/> **default:** `/api-local`                             |
+| `VITE_FRONTEND_VERSION`    | Set Version from Frontend. <br/> **default:** `development`                            |
+| `VITE_FRONTEND_COMMIT_SHA` | Set Git Commit SHA. <br/> **default:** `<current sha>`                                 |
+| `VITE_FRONTEND_BRANCH`     | Set Git Branch. <br/> **default:** `<current git branch>`                              |
+| `VITE_FRONTEND_BUILD_TIME` | Set time when frontend has been built. <br/> **default:** `<current time>`             |
+| `NODE_ENV`                 | Set development environment. Possible values: `production`, `staging` or `development` |
 
-
-- Aktuell verwendet VITE_BACKEND_BASEURL und NODE_ENV
+Please note: Currently only `VITE_BACKEND_BASEURL` and `NODE_ENV` are used.
