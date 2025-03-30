@@ -1,64 +1,62 @@
-
-## Vorbereitung
-Für die Entwicklung im Frontend werden mehrere Dependencies benötigt wie z.B. node. Folgende Dependencies werden benötigt.
+## Preparation
+Several dependencies are required for frontend development, such as Node.js. The following dependencies are needed:
 
 - [Node.js](https://nodejs.org/en)
 - [Yarn](https://yarnpkg.com/)
-- [Docker](https://www.docker.com/) (wird zum erstellen vom Backend Client benötigt)
+- [Docker](https://www.docker.com/) (required to create the backend client)
 - [fnm](https://github.com/Schniz/fnm) (optional)
 
-`fnm` ist optional aber empfehlenswert, damit mit der selben Node Version gearbeitet wird. `fnm` ist ein Node.js Version Manager. Im Frontend Repository existiert eine `.node-version`, welche `fnm` versteht. Mittels folgenden Befehl in selben Verzeichnis wie die besagte Datei, wird sichergestellt, das die korrekte Node Version verwendet wird
+`fnm` is optional but recommended to ensure the same Node.js version is used. `fnm` is a Node.js version manager. The frontend repository contains a `.node-version` file, which `fnm` can interpret. To ensure the correct Node.js version is used, run the following command in the same directory as the mentioned file:
 
 ```bash
 fnm use
 ```
 
-Nachdem alle benötigten Tools installiert sind, kann das Projekt initialisiert werden. Das Repository besteht aus einem Workspace, welches unter workspaces hat. So beinhaltet z.B. `backend-client` den Client für die API zum Backend und `frontend` den Code zum Frontend. Mehr dazu hier...
+Once all the necessary tools are installed, the project can be initialized. The repository consists of a workspace that contains multiple workspaces. For example, `backend-client` includes the client for the backend API, and `frontend` contains the frontend code. More details can be found in [Yarn workspaces chapter](https://github.com/green-ecolution/green-ecolution-frontend/wiki/Yarn-Workspaces).
 
-Als erstes werden die Dependencies für die Anwendung mittels `yarn` installiert.
+First, install the dependencies for the application using yarn:
 
 ```bash
 yarn install
 ```
 
-## Backend Client generieren
-Es gibt zwei Möglichkeiten, den API Client zu erstellen. Einmal eine lokal laufende Backend oder über die veröffentlichte Developer Backend Instanz.
+## Generate Backend Client
+There are two ways to generate the API client: Either from a locally running backend or from the published developer backend instance.
 
-### TL;DR
-**Lokale Backend Instanz**
+### Generate Backend Client using local instance
 ```bash
-yarn generate:local # Holt sich api-docs.json von http://localhost:3000
+yarn generate:local # Fetches api-docs.json from http://localhost:3000
 yarn rebuild
 ```
 
-**Veröffentlichte Developer Backend Instanz**
+### Generate Backend Client using published instance
 ```bash
-yarn generate # Holt sich api-docs.json von https://app.dev.green-ecolution.de
+yarn generate # Fetches api-docs.json from https://app.dev.green-ecolution.de
 yarn rebuild
 ```
 
-### Erläuterung
-Näheres zu dem Skript ist in der [Backend Client Dokumentation](https://github.com/green-ecolution/green-ecolution-frontend/wiki/Backend-Client#backend-client-generieren) ersichtlich
+### Explanation
+More details about the script can be found in the [Backend Client Documentation](https://github.com/green-ecolution/green-ecolution-frontend/wiki/Backend-Client#generating-the-backend-client).
 
-## Vite Server starten
-Da nun alle Abhängigkeiten und der Backend Client existieren, kann die Developer Umgebung mittels Vite gestartet werden. Standardmäßig ist Vite unter der Adresse `http://localhost:5173` erreichbar. In der Console beim Starten steht allerdings, unter welcher Adresse Vite erreichbar ist. Zum starten wird folgender Befehl ausgeführt:
+## Starting the Vite Server
+Now that all dependencies and the backend client are available, the development environment can be started using Vite. By default, Vite is accessible at `http://localhost:5173`. The exact address is displayed in the console when starting the server. To start, run the following command:
 
 ```bash
 yarn dev
 ```
 
-## Verbindung zum Backend
-Das Frontend benötigt eine Verbindung zum Backend, um Daten zu erhalten. Folgende Möglichkeiten existieren, um sich mit verschiedenen Backends zu verbinden. Dabei wird der Path zur api angepasst. Innerhalb von Vite leitet der Proxy die Anfrage  an unterschiedliche Server weiter. Der Pfad kann mittels der Umgebungsvariable `VITE_BACKEND_BASEURL` gesetzt werden. Ist nichts gesetzt, wird auf Punkt 1. weitergeleitet.
+## Connecting to the Backend
+The frontend requires a connection to the backend to fetch data. There are different ways to connect to various backends by adjusting the API path. Within Vite, the proxy forwards requests to different servers. The path can be set using the environment variable `VITE_BACKEND_BASEURL`. If no value is set, option 1 is used by default.
 
-1. Verbindung über `/api-local` geht zum lokal laufenden Backend `http://localhost:3000/api` (default)
-2. Verbindung über `/api-dev` geht zu `https://app.dev.green-ecolution.de/api`
-3. Verbindung über `/api-stage` geht zu `https://app.stage.green-ecolution.de/api`
+1. Connection via `/api-local` Points to the locally running backend at `http://localhost:3000/api` (default)
+2. Connection via `/api-dev` Points to `https://app.dev.green-ecolution.de/api`
+3. Connection via `/api-stage` Points to`https://app.stage.green-ecolution.de/api`
 
 ![green-ecolution-vite-proxy](https://github.com/user-attachments/assets/b9656ca1-2a67-44c7-b1a1-6c9a62795452)
 
 
-### Vite in einem Modus starten
-Um nun Vite in einem Modus für die Backend Verbindung zu starten, muss lediglich die Umgebungsvariable beim Starten gesetzt werden. Beispiel für die Verbindung zur öffentlichen dev Umgebung:
+### Starting Vite in a Specific Mode
+To start Vite in a mode that connects to a specific backend, simply set the environment variable before starting the server. For example, to connect to the public dev environment:
 
 ```bash
 VITE_BACKEND_BASEURL=/api-dev yarn dev
